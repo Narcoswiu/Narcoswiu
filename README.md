@@ -24,9 +24,10 @@ public class Nikolai : Developer
     public string[] Backend  => ["C#", ".NET", "ASP.NET Core", "SignalR", "EF Core"];
     public string[] Frontend => ["Next.js", "React", "TypeScript", "Tailwind"];
     public string[] Data     => ["MS SQL", "PostgreSQL", "Oracle PL/SQL", "Supabase"];
-    public string[] AI       => ["AI assistants", "AI agents", "Automations"];
+    public string[] AI       => ["AI assistants", "AI agents", "Automations", "Claude API", "MCP"];
+    public string[] Tools    => ["Claude Code", "Cursor", "GitHub Copilot", "OpenAI Codex", "Docker"];
 
-    public string Latest => "Fadata PL/SQL + AI Tech Academy — completed 🏅";
+    public string Latest => "AI Coder: Claude Code & Coding Agents — completed 🏅";
 
     public string Motto => "Ship it, measure it, make it faster.";
 }
@@ -48,6 +49,26 @@ public class Nikolai : Developer
 ![Oracle PL/SQL](https://img.shields.io/badge/Oracle_PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+**🤖 AI engineering**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge)
+![Claude API](https://img.shields.io/badge/Claude_API-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-6E7681?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-8957E5?style=for-the-badge&logo=probot&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-1F6FEB?style=for-the-badge)
+
+**⚙️ Backend tooling, testing & delivery**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-000000?style=for-the-badge&logo=drizzle&logoColor=C5F74F)
 
 </div>
 
@@ -225,6 +246,24 @@ Takes over the routine between systems: **enquiry → CRM in seconds**, reports 
 </div>
 
 ## 🎓 Education
+
+### 🤖 Udemy — AI Coder: Complete Claude Code & Coding Agents Course
+
+<div align="center">
+
+<a href="https://www.udemy.com/certificate/UC-1200a137-c70b-4d15-8095-5ca5d97d9673/"><img src="assets/udemy-ai-coder-certificate.jpg" width="560" alt="Udemy certificate: AI Coder: Complete Claude Code & Coding Agents Course" /></a>
+
+![Completed](https://img.shields.io/badge/Completed-%E2%9C%93-2EA043?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Coding Agents](https://img.shields.io/badge/Coding_Agents-8957E5?style=for-the-badge&logo=probot&logoColor=white)
+
+**Certificate of Completion**
+
+👨‍🏫 &nbsp;**Ed Donner** × **Ligency** &nbsp;·&nbsp;⏱️ &nbsp;16.5 hours &nbsp;·&nbsp;🗓️ &nbsp;23 December 2026
+
+[![Verify](https://img.shields.io/badge/Verify_on_Udemy-%E2%86%92-A435F0?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com/certificate/UC-1200a137-c70b-4d15-8095-5ca5d97d9673/)
+
+</div>
 
 ### 🏅 Fadata — PL/SQL + AI Tech Academy
 
